@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: asd-benchmark-deploy
+    env: docker
+    plan: free
+    dockerfilePath: Dockerfile
